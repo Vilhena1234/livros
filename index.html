@@ -1,73 +1,138 @@
-<!DOCTYPE html>
-<html lang="pt">
+<!doctype html>
+<html lang="pt-PT">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Luís Vilhena | Poesia e Prosa</title>
-
-    <meta name="description" content="Site oficial de Luís Vilhena (MiguelV), autor de poesia e prosa. Conheça a biografia, obras publicadas e contactos.">
-    <meta name="author" content="Luís Vilhena">
-
-    <link rel="stylesheet" href="color.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luís Vilhena | Poesia e Prosa</title>
+  <meta name="description" content="Site oficial de Luís Vilhena (MiguelV), escritor e poeta. Conheça as suas obras, a biografia, as novidades literárias e os contactos.">
+  <meta name="author" content="Luís Vilhena">
+  <meta name="theme-color" content="#f8f5ee">
+  <link rel="canonical" href="https://vilhena1234.github.io/livros/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:site_name" content="Luís Vilhena | MiguelV">
+  <meta property="og:title" content="Luís Vilhena | Poesia e Prosa">
+  <meta property="og:description" content="Site oficial de Luís Vilhena (MiguelV), escritor e poeta. Conheça as suas obras, a biografia, as novidades literárias e os contactos.">
+  <meta property="og:url" content="https://vilhena1234.github.io/livros/">
+  <meta property="og:image" content="https://vilhena1234.github.io/livros/img/pai.avif">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="color.css">
 </head>
-
-<body>
-
-    <!-- Splash Screen -->
-    <div class="splash-screen" onclick="hideSplash()">
-        <div class="splash-content">
-            <h1 class="slogan">“A única coisa que me faz viver é o Amor e por ele quero morrer”</h1>
-            <p class="author">Luís Vilhena</p>
-            <span class="splash-tip">Clique para entrar</span>
-        </div>
+<body id="topo">
+<a class="skip-link" href="#main-content">Saltar para o conteúdo</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="#topo" aria-label="Luís Vilhena — página inicial">Luís Vilhena<span>MiguelV</span></a>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="#obras">Obras</a>
+      <a href="#biografia">O autor</a>
+      <a href="noticias.html">Novidades</a>
+      <a class="nav-contact" href="#contato">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main id="main-content">
+  <section class="shell hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Poesia e prosa</p>
+      <h1 id="hero-title">Palavras que <em>tocam a alma.</em></h1>
+      <p class="hero-intro">Luís Vilhena escreve sobre o amor, a esperança e a condição humana. Descubra histórias e poemas que nos aproximam daquilo que sentimos.</p>
+      <div class="actions">
+        <a class="button" href="#obras">Explorar obras <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="#biografia">Conhecer o autor</a>
+      </div>
     </div>
-
-    <!-- Navegação -->
-    <header class="main-header">
-        <nav class="navbar">
-            <a href="#topo" class="logo">MiguelV</a>
-
-            <ul class="nav-links">
-                <li><a href="#biografia">Biografia</a></li>
-                <li><a href="#obras">Obras</a></li>
-                <li><a href="noticias.html">Novidades</a></li>
-                <li><a href="#contato">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main id="topo">
-        <!-- Hero -->
-        <section class="hero-section">
-            <div class="hero-content">
-                <p class="hero-kicker">Poesia, emoção e humanidade</p>
-                <h1>Luís Vilhena</h1>
-                <p class="hero-description">
-                    Um espaço dedicado à poesia, à prosa e às obras de um autor que escreve
-                    com sensibilidade sobre o amor, a vida e a realidade humana.
-                </p>
-                <a href="#obras" class="btn">Descobrir Obras</a>
-            </div>
-        </section>
-
-        <!-- Biografia -->
-        <section id="biografia" class="section">
-            <div class="section-heading">
-                <span class="section-label">Biografia</span>
-                <h2>Sobre o Autor</h2>
-            </div>
-
-            <div class="bio-container">
-                <div class="bio-image-wrapper">
-                    <img src="img/pai.avif" alt="Foto de Luís Vilhena" class="bio-image" loading="lazy">
-                </div>
-
-                <div class="bio-text">
-                    <p>
+    <figure class="hero-portrait">
+      <img src="img/pai.avif" alt="Retrato de Luís Vilhena" fetchpriority="high" decoding="async">
+      <figcaption>Luís Vilhena<span>Escritor e poeta</span></figcaption>
+    </figure>
+  </section>
+  <section class="catalog section" id="obras" aria-labelledby="books-title">
+    <div class="shell">
+      <div class="section-top">
+        <h2 id="books-title">Obras publicadas</h2>
+        <p>Uma coleção de poesia e romance.</p>
+      </div>
+      <div class="book-grid">
+      <article class="book">
+        <a class="book-cover-link" href="os%20reclusos.html" aria-label="Conhecer Os Reclusos – Um Olhar de Esperança">
+          <img src="img/os%20reclusos.webp" alt="Capa de Os Reclusos – Um Olhar de Esperança" loading="lazy" decoding="async">
+        </a>
+        <p class="book-genre">Poesia · Reflexão social</p>
+        <h3><a href="os%20reclusos.html">Os Reclusos<span class="book-subtitle">Um Olhar de Esperança</span></a></h3>
+        <p class="book-description">Uma reflexão sobre a dignidade humana e a possibilidade de recomeçar.</p>
+        <a class="book-more" href="os%20reclusos.html" aria-label="Conhecer a obra Os Reclusos – Um Olhar de Esperança">Conhecer obra <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="book">
+        <a class="book-cover-link" href="sonha%20e%20acredita.html" aria-label="Conhecer Sonha &amp; Acredita">
+          <img src="img/sonha%20e%20acredita.webp" alt="Capa de Sonha &amp; Acredita" loading="lazy" decoding="async">
+        </a>
+        <p class="book-genre">Poesia · Inspiração</p>
+        <h3><a href="sonha%20e%20acredita.html">Sonha &amp; Acredita</a></h3>
+        <p class="book-description">Uma mensagem de coragem, fé e confiança nos sonhos.</p>
+        <a class="book-more" href="sonha%20e%20acredita.html" aria-label="Conhecer a obra Sonha &amp; Acredita">Conhecer obra <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="book">
+        <a class="book-cover-link" href="um%20rosto%20de%20amor.html" aria-label="Conhecer Um Rosto de Amor">
+          <img src="img/um%20rosto%20de%20amor.webp" alt="Capa de Um Rosto de Amor" loading="lazy" decoding="async">
+        </a>
+        <p class="book-genre">Romance</p>
+        <h3><a href="um%20rosto%20de%20amor.html">Um Rosto de Amor</a></h3>
+        <p class="book-description">Uma história sobre a dor, a esperança e o poder do amor.</p>
+        <a class="book-more" href="um%20rosto%20de%20amor.html" aria-label="Conhecer a obra Um Rosto de Amor">Conhecer obra <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="book">
+        <a class="book-cover-link" href="silencio%20do%20amor.html" aria-label="Conhecer O Silêncio do Amor">
+          <img src="img/o%20silencio%20do%20amor.webp" alt="Capa de O Silêncio do Amor" loading="lazy" decoding="async">
+        </a>
+        <p class="book-genre">Poesia</p>
+        <h3><a href="silencio%20do%20amor.html">O Silêncio do Amor</a></h3>
+        <p class="book-description">Uma viagem poética pela natureza, pelos afetos e pelas emoções.</p>
+        <a class="book-more" href="silencio%20do%20amor.html" aria-label="Conhecer a obra O Silêncio do Amor">Conhecer obra <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="book">
+        <a class="book-cover-link" href="palavras%20vivas.html" aria-label="Conhecer Palavras Vivas">
+          <img src="img/palavras%20vivas.webp" alt="Capa de Palavras Vivas" loading="lazy" decoding="async">
+        </a>
+        <p class="book-genre">Poesia</p>
+        <h3><a href="palavras%20vivas.html">Palavras Vivas</a></h3>
+        <p class="book-description">Sessenta poemas sobre o amor e a beleza das coisas simples.</p>
+        <a class="book-more" href="palavras%20vivas.html" aria-label="Conhecer a obra Palavras Vivas">Conhecer obra <span aria-hidden="true">→</span></a>
+      </article>
+      </div>
+    </div>
+  </section>
+  <section class="quote-band" aria-label="Palavras do autor">
+    <div class="shell">
+      <blockquote>“Foi no silêncio das pedras que escutei a voz do coração.”</blockquote>
+      <p>Luís Vilhena · <cite>Um Rosto de Amor</cite></p>
+    </div>
+  </section>
+  <section class="shell featured section" id="destaque" aria-labelledby="featured-title">
+    <a class="featured-cover" href="um%20rosto%20de%20amor.html" aria-label="Conhecer Um Rosto de Amor">
+      <img src="img/um%20rosto%20de%20amor.webp" alt="Capa de Um Rosto de Amor" loading="lazy" decoding="async">
+    </a>
+    <div class="feature-copy">
+      <p class="eyebrow">Em destaque · Romance</p>
+      <h2 id="featured-title">Um Rosto de Amor</h2>
+      <p class="lead">Entre a dor, a esperança e o recomeço, uma história sobre a força transformadora do amor e as escolhas que marcam uma vida.</p>
+      <div class="actions">
+        <a class="button" href="um%20rosto%20de%20amor.html">Conhecer o livro <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="https://www.wook.pt/livro/um-rosto-de-amor-luis-vilhena/28383857" target="_blank" rel="noopener noreferrer">Comprar na Wook</a>
+      </div>
+    </div>
+  </section>
+  <section class="bio section" id="biografia" aria-labelledby="bio-title">
+    <div class="shell bio-grid">
+      <div>
+        <p class="eyebrow">Biografia</p>
+        <h2 id="bio-title">O homem por detrás das palavras.</h2>
+      </div>
+      <div class="bio-copy">
+        <p>
                         <strong>Luís Vilhena (MiguelV)</strong> nasceu em Serpa, a 12 de julho de 1970,
                         e exerce a profissão de professor de Matemática.
                     </p>
@@ -89,136 +154,42 @@
                         realidade que nos rodeia, procurando tocar o leitor através da sensibilidade,
                         do amor e da condição humana.
                     </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Obras Publicadas -->
-        <section id="obras" class="section obras">
-            <div class="section-heading">
-                <span class="section-label">Bibliografia</span>
-                <h2>Obras Publicadas</h2>
-            </div>
-
-            <div class="book-container">
-                <article class="book">
-                    <img src="img/os reclusos.webp" alt="Capa do livro Os Reclusos - Um Olhar de Esperança" loading="lazy">
-                    <h3 class="book-title">Os Reclusos - Um Olhar de Esperança</h3>
-                    <a href="os reclusos.html?from=index" class="btn" target="_blank" rel="noopener noreferrer">Saiba Mais</a>
-                </article>
-
-                <article class="book">
-                    <img src="img/sonha e acredita.webp" alt="Capa do livro Sonha e Acredita" loading="lazy">
-                    <h3 class="book-title">Sonha e Acredita</h3>
-                    <a href="sonha e acredita.html?from=index" class="btn" target="_blank" rel="noopener noreferrer">Saiba Mais</a>
-                </article>
-
-                <article class="book">
-                    <img src="img/um rosto de amor.webp" alt="Capa do livro Um Rosto de Amor" loading="lazy">
-                    <h3 class="book-title">Um Rosto de Amor</h3>
-                    <a href="um rosto de amor.html?from=index" class="btn" target="_blank" rel="noopener noreferrer">Saiba Mais</a>
-                </article>
-
-                <article class="book">
-                    <img src="img/o silencio do amor.webp" alt="Capa do livro O Silêncio do Amor" loading="lazy">
-                    <h3 class="book-title">O Silêncio do Amor</h3>
-                    <a href="silencio do amor.html?from=index" class="btn" target="_blank" rel="noopener noreferrer">Saiba Mais</a>
-                </article>
-
-                <article class="book">
-                    <img src="img/palavras vivas.webp" alt="Capa do livro Palavras Vivas" loading="lazy">
-                    <h3 class="book-title">Palavras Vivas</h3>
-                    <a href="palavras vivas.html?from=index" class="btn" target="_blank" rel="noopener noreferrer">Saiba Mais</a>
-                </article>
-            </div>
-        </section>
-
-        <!-- Contacto -->
-        <section id="contato" class="section contact-section">
-            <div class="section-heading">
-                <span class="section-label">Contacto</span>
-                <h2>Entre em Contacto</h2>
-            </div>
-
-            <div class="contact-grid">
-                <div class="contact-card">
-                    <h3>Informações</h3>
-                    <p><strong>Morada:</strong> Praceta Dr. Clementino de Brito Pinto, nº2, 4º Dto, 8000-327 Faro</p>
-                    <p><strong>Email:</strong> <a href="mailto:luisvilhenalara@gmail.com">luisvilhenalara@gmail.com</a></p>
-                    <p><strong>Telefone:</strong> <a href="tel:+351919508047">919 508 047</a></p>
-                </div>
-
-                <form class="contact-form" action="/" method="POST">
-                    <div class="form-group">
-                        <label for="name">Nome</label>
-                        <input type="text" id="name" name="name" placeholder="O seu nome" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email" placeholder="O seu e-mail" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="message">Mensagem</label>
-                        <textarea id="message" name="message" rows="6" placeholder="Escreva a sua mensagem..." required></textarea>
-                    </div>
-
-                    <button type="submit" class="btn btn-submit">Enviar Mensagem</button>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <!-- Rodapé -->
-    <footer class="footer">
-        <p>&copy; 2025 Luís Vilhena (MiguelV). Todos os direitos reservados.</p>
-
-        <div class="social-icons">
-            <a href="https://www.instagram.com/luisvilhenamiguel/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                <i class="fa-brands fa-instagram"></i>
-            </a>
-            <a href="https://www.facebook.com/luisvilhenamiguel" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                <i class="fa-brands fa-facebook-f"></i>
-            </a>
-        </div>
-    </footer>
-
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const urlParams = new URLSearchParams(window.location.search);
-            const fromPage = urlParams.get("from");
-
-            if (sessionStorage.getItem("splashShown") || fromPage === "detalhe") {
-                document.querySelector(".splash-screen").style.display = "none";
-            } else {
-                setTimeout(hideSplash, 1800);
-            }
-        });
-
-        function hideSplash() {
-            const splash = document.querySelector(".splash-screen");
-            if (!splash) return;
-
-            splash.classList.add("splash-hidden");
-
-            setTimeout(() => {
-                splash.style.display = "none";
-            }, 700);
-
-            sessionStorage.setItem("splashShown", "true");
-        }
-
-        window.addEventListener("scroll", function () {
-            const header = document.querySelector(".main-header");
-            if (!header) return;
-
-            if (window.scrollY > 30) {
-                header.classList.add("scrolled");
-            } else {
-                header.classList.remove("scrolled");
-            }
-        });
-    </script>
+      </div>
+    </div>
+  </section>
+  <section class="shell section news-teaser" aria-labelledby="news-title">
+    <div>
+      <h2 id="news-title">Novidades literárias</h2>
+      <p>Acompanhe apresentações, lançamentos e eventos à medida que são anunciados.</p>
+    </div>
+    <a class="text-link" href="noticias.html">Ver novidades <span aria-hidden="true">→</span></a>
+  </section>
+  <section class="contact-section section" id="contato" aria-labelledby="contact-title">
+    <div class="shell contact-grid">
+      <div>
+        <p class="eyebrow">Contacto</p>
+        <h2 id="contact-title">Vamos conversar.</h2>
+        <p class="lead">Para questões sobre as obras, eventos literários ou colaborações, entre em contacto diretamente com o autor.</p>
+        <a class="button" href="mailto:luisvilhenalara@gmail.com">Escrever ao autor <span aria-hidden="true">→</span></a>
+      </div>
+      <address class="contact-info">
+        <div><span>Email</span><a href="mailto:luisvilhenalara@gmail.com">luisvilhenalara@gmail.com</a></div>
+        <div><span>Telefone</span><a href="tel:+351919508047">+351 919 508 047</a></div>
+        <div><span>Localidade</span>Faro, Portugal</div>
+      </address>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <a class="brand" href="index.html">Luís Vilhena<span>MiguelV</span></a>
+    <p>© Luís Vilhena (MiguelV). Todos os direitos reservados.</p>
+    <nav class="footer-links" aria-label="Contactos e redes sociais">
+      <a href="mailto:luisvilhenalara@gmail.com">Email</a>
+      <a href="https://www.instagram.com/luisvilhenamiguel/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.facebook.com/luisvilhenamiguel" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
